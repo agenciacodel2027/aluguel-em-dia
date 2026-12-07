@@ -315,6 +315,7 @@
       "<label>Mensagem de atraso</label><textarea id='mAtraso'>" + esc(a.msgs.atraso) + "</textarea><label>Mensagem de renovação</label><textarea id='mRenovar'>" + esc(a.msgs.renovar) + "</textarea>" +
       "<p class='sub'>Use {nome}, {imovel}, {data}, {valor}, {dias}, {pix} e {dono}: o app troca pelos dados de cada inquilino.</p></div>" +
       "<button class='btn pri grande' data-salvarajustes>Salvar</button>" +
+      "<h2>Ajuda</h2><div class='cartao'><a class='btn' href='manual.html' target='_blank'>Abrir o manual de uso</a></div>" +
       "<h2>Seus dados</h2><div class='cartao'><p class='sub'>Os dados ficam guardados neste aparelho. Faça uma cópia de vez em quando.</p><div class='botoes'><button class='btn' data-copia>Baixar cópia de segurança</button><label class='btn' style='margin:0'>Restaurar cópia<input type='file' id='restaurar' accept='.json' hidden></label>" +
       "<button class='btn perigo' data-zerar>Começar do zero</button></div></div>";
   }
